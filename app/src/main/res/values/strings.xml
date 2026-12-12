@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Prayer Reminder</string>
+    <string name="channel_azan_name">Prayer Azan Alerts</string>
+    <string name="channel_azan_desc">Scheduled prayer time notifications with Azan chime</string>
+    <string name="channel_simple_name">Prayer Reminders</string>
+    <string name="channel_simple_desc">Pre-prayer and subtle prayer time notifications</string>
+    <string name="channel_ramadan_name">Ramadan Sehri &amp; Iftar</string>
+    <string name="channel_ramadan_desc">Daily fasting reminders for Sehri and Iftar</string>
+</resources>

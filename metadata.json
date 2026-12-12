@@ -1,0 +1,6 @@
+{
+  "name": "Prayer Reminder",
+  "description": "Islamic daily prayer times, Azan notifications, Qibla compass, Ramadan Sehri and Iftar schedule, and Hijri calendar in English and Urdu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
